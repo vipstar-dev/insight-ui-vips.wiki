@@ -9,7 +9,7 @@ git clone https://github.com/creationix/nvm.git ~/.nvm
 . ~/.nvm/nvm.sh
 nvm install v6
 ```
-まあ真ん中の1行は`.bashrcに書き込んでおくと楽。
+まあ真ん中の1行は`.bashrc`に書き込んでおくと楽。
 あと、`nvm use v6`も書いておけば起動時からnodeのバージョン指定ができるので楽。
 
 次はbitcoreのビルドかな、まあここは省略。
